@@ -1,70 +1,75 @@
 # Virtual Invitation
 
-Interactive 3D wedding invitations, built mobile-first. Each folder is a self-contained static site with no build step and no dependencies to install.
+Interactive wedding invitations, built mobile-first. Each folder is a self-contained static site with no build step and no dependencies to install.
 
-The invitations are in two collections:
+The invitations are in three collections:
 
-- **`desi/`** — Bangladeshi and South Asian Muslim weddings, including several royal designs.
-- **`western/`** — classic Western-style weddings.
+- **`desi/`**: Bangladeshi and South Asian Muslim weddings.
+- **`western/`**: classic Western-style weddings.
+- **`story/`**: illustrated, scroll-animated story invitations, plus the prompts and tools for the next story types.
+
+## Demo details (the same in every invitation)
+
+| | |
+|---|---|
+| Couple | **Ayaan & Aisha** (Ayaan Rahman & Aisha Chowdhury where a surname is needed) |
+| Families | Ayaan, son of Mr Rafiq Rahman & Mrs Nasreen Rahman · Aisha, daughter of Mr Kamal Chowdhury & Mrs Farhana Chowdhury |
+| Holud | Thursday, 11 February 2027 · 4 pm · Ivory Garden Courtyard, Lake Road, Gulshan, Dhaka · women in burnt orange or terracotta, men in white Panjabi |
+| Wedding / Reception | Saturday, 13 February 2027 · 7 pm · The Grand Pearl Ballroom, Banani, Dhaka |
+| Walima | Monday, 15 February 2027 · 8 pm · Rosewood Lawn, Dhanmondi, Dhaka |
+| Reply by | 15 January 2027 |
+
+Single-day invitations (the Western ones) use the Wedding / Reception date and venue.
 
 ## Desi collection
 
 | # | Invitation | Live link | What happens |
 |---|---|---|---|
-| 01 | Mehedi | [open](https://arafatanam.github.io/Virtual-Invitation/desi/01-mehndi/) | A mehedi cone pipes the design onto a 3D hand. The paste dries and flakes off to reveal the stain, and then guests hunt for the groom’s hidden initial. |
-| 02 | Shahi Mahal (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/02-haveli/) | Carved palace doors swing open onto a walk through Mughal arches hung with marigolds, ending at the couple’s royal pavilion. |
-| 03 | Churi | [open](https://arafatanam.github.io/Virtual-Invitation/desi/03-churiyan/) | Glass, gold and kundan bangles drop onto a wrist and jingle when tapped. For each event they re-form into a new shape (stack, spiral, orb, wreath, interlinked pair). |
-| 04 | Alpona | [open](https://arafatanam.github.io/Virtual-Invitation/desi/04-alpona/) | An alpona pours in from coloured powder, ringed by brass lanterns. It turns into a new design for each event, including an eight-point Islamic star, and finally spells the couple’s names. |
-| 05 | Nikah Farman (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/05-nikah/) | Break the wax seal and a royal scroll unrolls (Bismillah, names in Bengali) in front of a moonlit Mughal palace with a reflecting pool and fireworks. |
-| 06 | Gaye Holud | [open](https://arafatanam.github.io/Virtual-Invitation/desi/06-holud/) | A bright daytime design with blooming 3D marigolds, swinging garland ropes and turmeric splashes on every tap. |
-| 07 | Shahi Biye (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/07-darbar/) | Haggle over the gate-dhora fee and snip the ribbon, then walk the red carpet through a darbar hall with crystal chandeliers to the couple’s stage. |
-| 08 | Jamdani (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/08-jamdani/) | A handloom weaves the invitation thread by thread in jamdani motifs, then the cloth lifts off as a flowing 3D sari. |
-| 09 | Jewel Box (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/09-jewel-box/) | A burgundy velvet box opens to a music-box melody. A faceted diamond ring rises from the satin, and each celebration swaps the stone (citrine, diamond, ruby, emerald, sapphire). |
+| 06 | Gaye Holud | [open](https://arafatanam.github.io/Virtual-Invitation/desi/06-holud/) | Holud only. A bright daytime design with blooming 3D marigolds, swinging garland ropes and turmeric splashes on every tap. |
 | 10 | Gold Foil (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/10-gold-foil/) | A luxury stationery suite. Break the gold seal and the card slides out of an emerald envelope. The gold foil catches the light as you tilt your phone, and the remaining cards are dealt out as you scroll. |
-| 11 | Royal Peacock (royal) | [open](https://arafatanam.github.io/Virtual-Invitation/desi/11-peacock/) | A Mughal peacock fan of iridescent 3D feathers sweeps open around a gold monogram medallion. Tap it and the peacock rattles its train. |
-| H&T | Hamza & Tahia | [open](https://arafatanam.github.io/H-T-Virtual-Wedding-Card/) | Moved to its own repository, [H-T-Virtual-Wedding-Card](https://github.com/arafatanam/H-T-Virtual-Wedding-Card): "Our Story" (an illustrated, scroll-scrubbed film) and "The Card" (a curtain-reveal card). |
 
 ## Western collection
 
-| # | Invitation | Live link |
-|---|---|---|
-| 01 | Stardust | [open](https://arafatanam.github.io/Virtual-Invitation/western/01-stardust/) |
-| 02 | Theatre | [open](https://arafatanam.github.io/Virtual-Invitation/western/02-theatre/) |
-| 03 | Garden | [open](https://arafatanam.github.io/Virtual-Invitation/western/03-garden/) |
-| 04 | Storybook | [open](https://arafatanam.github.io/Virtual-Invitation/western/04-storybook/) |
-| 05 | Lanterns | [open](https://arafatanam.github.io/Virtual-Invitation/western/05-lanterns/) |
-| 06 | Snow Globe | [open](https://arafatanam.github.io/Virtual-Invitation/western/06-snowglobe/) |
-| 07 | Pop-up Card | [open](https://arafatanam.github.io/Virtual-Invitation/western/07-popup/) |
-| 08 | Vinyl | [open](https://arafatanam.github.io/Virtual-Invitation/western/08-vinyl/) |
-| 09 | Kinetic Type | [open](https://arafatanam.github.io/Virtual-Invitation/western/09-kinetic/) |
-| 10 | Disco | [open](https://arafatanam.github.io/Virtual-Invitation/western/10-disco/) |
+| # | Invitation | Live link | What happens |
+|---|---|---|---|
+| 01 | Stardust | [open](https://arafatanam.github.io/Virtual-Invitation/western/01-stardust/) | An invitation written in stars, with bloom-lit 3D starfields for each chapter. |
+| 03 | Garden | [open](https://arafatanam.github.io/Virtual-Invitation/western/03-garden/) | Break the wax seal on an envelope; petals and butterflies drift over a rose arch. |
+| 10 | Disco | [open](https://arafatanam.github.io/Virtual-Invitation/western/10-disco/) | Neon sign, mirror ball and a dance floor that lights up on tap. |
+| 11 | Curtain | [open](https://arafatanam.github.io/Virtual-Invitation/western/11-curtain/) | A draped stage opens on tap and re-dresses itself for each celebration as you scroll (Three.js). One-event versions: [holud](https://arafatanam.github.io/Virtual-Invitation/western/11-curtain/holud/), [reception](https://arafatanam.github.io/Virtual-Invitation/western/11-curtain/reception/), [walima](https://arafatanam.github.io/Virtual-Invitation/western/11-curtain/walima/). |
 
-Open the links on a phone with the sound on. Every invitation starts with a tap, because browsers only allow audio to play after the user interacts with the page.
+## Story collection
+
+| Invitation | Live link | What happens |
+|---|---|---|
+| All story types | [open](https://arafatanam.github.io/Virtual-Invitation/story/) | Landing page. |
+| Type 1 | [open](https://arafatanam.github.io/Virtual-Invitation/story/type-1/) | Old-town lane with a domed skyline, a palace ghat, and a marble pavilion. |
+| Type 2 | [open](https://arafatanam.github.io/Virtual-Invitation/story/type-2/) | Seaside lane with the sun setting into the sea, river steps, and a swing by the sea. |
+| Our Story | [open](https://arafatanam.github.io/Virtual-Invitation/story/our-story/) | An ivory illustrated film that plays by itself, with the families written on a bank of clouds. |
+
+Types 3 to 6 (Dhaka, Chattogram, Sylhet, Lantern night) are planned. Their Gemini prompts are in `story/prompts/`, the pictures go in `story/uploads/type-N-<slug>/`, and `story/CLAUDE.md` has the full build procedure ("build type N").
 
 ## Folder layout
 
 ```
-<collection>/0X-name/
+desi/ and western/<0X-name>/
   index.html     ← all the text (names, dates, venues, events)
   css/style.css  ← colours and fonts (design tokens at the top, in :root)
   js/main.js     ← animation, countdown date, RSVP handling, music
-  vendor/        ← three.js r128 add-ons (where used) + music.js (music generated in code, no audio files)
+  vendor/        ← three.js add-ons (where used) + music.js (music generated in code)
+story/
+  type-N/        ← one story type (index.html, css, js, img, audio)
+  our-story/     ← the self-playing story film
+  cal/           ← "Save the date" calendar files shared by the story types
+  prompts/ uploads/ tools/ CLAUDE.md  ← for building the next types
 ```
 
 ## Editing details
 
-All names, dates and venues are placeholders.
-
 - **Text:** edit `index.html`.
-- **Countdown:** in `js/main.js`, search for `new Date('20`.
-- **Calendar and map buttons:** update the `href` links in `index.html`.
-- **Names drawn in 3D, on canvas or woven:**
-  - desi/02 — `makeNames()`
-  - desi/04 — `buildNameMask()`
-  - desi/08 — `buildMask()`
-  - desi/09 — the `lining` canvas
-  - desi/11 — `faceTex`
-
+- **Countdown:** in `js/main.js`, search for `new Date('20` (or `START` in `western/11-curtain`).
+- **Calendar and map buttons:** update the `href` links in `index.html`, and the `.ics` files in `story/cal/` and `western/11-curtain/cal/`.
+- **Names drawn on canvas:** `western/01-stardust` — `nameLines` and `dateLines` in `js/main.js`.
+- **Link previews:** `story/*/img/og.jpg` and `western/11-curtain/og*.jpg` show the names; recapture them after a change (open the page with `#og` at 1200 × 630).
 
 ## RSVP
 
@@ -72,7 +77,7 @@ The forms validate input and play their thank-you animations, but **they don’t
 
 ## Running locally
 
-Open any folder’s `index.html` in a browser, or serve the repo root with any static server, for example `npx serve .`.
+Serve the repo root with any static server, for example `python -m http.server`, and open a folder. Open the links on a phone with the sound on; every invitation starts with a tap, because browsers only allow audio after the user interacts with the page.
 
 ## Deploying
 

@@ -233,7 +233,7 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 document.querySelectorAll('.sign').forEach(el => io.observe(el));
 
 /* ================= countdown ================= */
-const target = new Date('2028-01-08T16:00:00+06:00').getTime();
+const target = new Date('2027-02-11T16:00:00+06:00').getTime();
 const cd = ['d', 'h', 'm', 's'].map(k => $('#cd-' + k));
 function count() { const s = Math.max(0, Math.floor((target - Date.now()) / 1000));
   [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60].forEach((n, i) => cd[i].textContent = String(n).padStart(2, '0')); }
@@ -242,9 +242,8 @@ count(); setInterval(count, 1000);
 /* ================= RSVP ================= */
 $('#form').addEventListener('submit', e => {
   e.preventDefault();
-  const name = $('#f-name').value.trim(), ev = [...document.querySelectorAll('fieldset input:checked')].map(i => i.value), n = +$('#f-count').value, err = $('#err');
+  const name = $('#f-name').value.trim(), ev = ['Holud'], n = +$('#f-count').value, err = $('#err');
   if (!name) { err.textContent = 'Please tell us your name.'; $('#f-name').focus(); return; }
-  if (!ev.length) { err.textContent = 'Pick at least one event.'; return; }
   err.textContent = '';
   // NOTE: connect a form backend here (Google Forms, Formspree, Supabase…) — { name, events: ev, guests: n }
   const list = ev.length > 1 ? ev.slice(0, -1).join(', ') + ' and ' + ev.at(-1) : ev[0];

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6efe3">
+<title>Ayaan &amp; Aisha · Our Story</title>
+<meta name="description" content="Ayaan & Aisha — an illustrated invitation. Holud, Reception and Walima, 11 to 15 February 2027, Dhaka.">
+<meta property="og:title" content="Ayaan & Aisha · Our Story">
+<meta property="og:description" content="Holud · Reception · Walima — 11 to 15 February 2027, Dhaka">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arafatanam.github.io/Virtual-Invitation/story/our-story/">
+<meta property="og:image" content="https://arafatanam.github.io/Virtual-Invitation/story/our-story/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Marcellus&display=swap">
+<link rel="preload" as="image" href="img/cover.webp">
+<link rel="preload" as="image" href="img/a1.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- Every picture is a layer; the scroll position scrubs one continuous timeline across them (see js/main.js). -->
+<div id="stage" aria-hidden="true">
+  <div class="scene" id="s-lane"><div class="kb">
+    <img src="img/a1.webp" alt="" fetchpriority="high">
+    <img class="x" id="a2" data-src="img/a2.webp" alt="">
+    <img class="x" id="a3" data-src="img/a3.webp" alt="">
+    <img class="x" id="a4" data-src="img/a4.webp" alt="">
+    <img class="x" id="a5" data-src="img/a5.webp" alt="">
+  </div></div>
+  <div class="scene" id="s-clouds"><img data-src="img/clouds.webp" alt=""></div>
+  <div class="scene" id="s-a5b"><img data-src="img/a5b.webp" alt=""></div>
+  <div class="scene" id="s-a6"><img data-src="img/a6.webp" alt=""></div>
+  <div class="scene mapped" id="s-room">
+    <img data-src="img/b1.webp" alt="">
+    <img class="x" id="b2" data-src="img/b2.webp" alt="">
+    <img class="x" id="b3" data-src="img/b3.webp" alt="">
+  </div>
+  <div class="scene mapped" id="s-river"><div class="kb" id="riverKb"><img data-src="img/c1.webp" alt=""><img class="sprite" id="boat" data-src="img/boat.webp" alt=""></div></div>
+  <!-- the card in her hand: drawn flat at 600×800 and mapped onto the painted card in perspective -->
+  <div id="cardFace"><div class="face">
+    <svg class="vine" viewBox="0 0 120 16"><path d="M4 8 Q30 -2 60 8 Q90 18 116 8" stroke="#9aa27e" fill="none" stroke-width="1.1"/><g fill="#d9a7a0"><circle cx="60" cy="8" r="2.6"/><circle cx="34" cy="4" r="1.8"/><circle cx="86" cy="12" r="1.8"/></g><g fill="#9aa27e"><ellipse cx="22" cy="6" rx="4" ry="1.6"/><ellipse cx="98" cy="10" rx="4" ry="1.6"/></g></svg>
+    <p>Join us for our<br>wedding celebrations</p>
+    <div class="pic"></div>
+  </div></div>
+  <div class="scene mapped" id="s-thumb"><img data-src="img/b3.webp" alt=""></div>
+
+  <div class="scene" id="s-ghat"><div class="kb"><img data-src="img/d1.webp" alt=""><img class="x" id="d2" data-src="img/d2.webp" alt=""></div></div>
+  <div class="scene" id="s-pav"><div class="kb"><img data-src="img/g1.webp" alt=""><div id="walkShadow"></div><img class="sprite" id="walkers" data-src="img/couple.webp" alt=""><img class="x" id="g1b" data-src="img/g1b.webp" alt=""><img class="x" id="g2" data-src="img/g2.webp" alt=""></div></div>
+  <div class="scene" id="s-events"><div class="kb"><img data-src="img/cover.webp" alt=""></div></div>
+  <canvas id="fx"></canvas>
+</div>
+
+<div id="ui">
+  <section class="gate" id="gate">
+    <p class="pre">You are invited</p>
+    <p class="mono">Ayaan <span>&amp;</span> Aisha</p>
+    <p class="gdate">11 · 02 · 2027 &nbsp;—&nbsp; 15 · 02 · 2027</p>
+  </section>
+
+  <div class="copy" id="c-names"><p class="nm">Ayaan</p><p class="amp">&amp;</p><p class="nm">Aisha</p></div>
+
+  <!-- the families: written on a bank of clouds that fills the screen -->
+  <div class="copy" id="c-family">
+    <p class="bless">By the grace of<br>Almighty Allah</p>
+    <div class="fam"><p class="nm">Ayaan</p><p class="rel">son of</p><p class="par">Mr Rafiq Rahman<br>&amp; Mrs Nasreen Rahman</p></div>
+    <p class="wed">is getting married to</p>
+    <div class="fam"><p class="nm">Aisha</p><p class="rel">daughter of</p><p class="par">Mr Kamal Chowdhury<br>&amp; Mrs Farhana Chowdhury</p></div>
+  </div>
+
+
+  <div class="copy" id="c-events">
+    <img class="garland" data-src="img/garland.webp" alt="">
+    <h2 class="script">The Celebrations</h2>
+    <article class="ev">
+      <svg class="ic" viewBox="0 0 40 40"><g fill="#e3a35c"><circle cx="20" cy="10" r="6"/><circle cx="29.5" cy="17" r="6"/><circle cx="26" cy="28" r="6"/><circle cx="14" cy="28" r="6"/><circle cx="10.5" cy="17" r="6"/></g><circle cx="20" cy="20" r="6" fill="#c0702c"/></svg>
+      <h3>Holud</h3>
+      <p class="when">Thursday, 11 February 2027 · 4 pm</p>
+      <p class="where">Ivory Garden Courtyard<br>Lake Road, Gulshan, Dhaka</p>
+      <p class="note">Women: burnt orange or terracotta<br>Men: white Panjabi</p>
+      <p class="links"><a data-ics="../cal/holud.ics" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ayaan%20%26%20Aisha%20%E2%80%94%20Holud&amp;dates=20270211T100000Z/20270211T160000Z&amp;location=Ivory%20Garden%20Courtyard%2C%20Lake%20Road%2C%20Gulshan%2C%20Dhaka">Save the date</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ivory%20Garden%20Courtyard%2C%20Lake%20Road%2C%20Gulshan%2C%20Dhaka">Directions ›</a></p>
+    </article>
+    <article class="ev">
+      <svg class="ic" viewBox="0 0 40 40"><circle cx="15" cy="23" r="9" fill="none" stroke="#b8904f" stroke-width="2.6"/><circle cx="25" cy="23" r="9" fill="none" stroke="#b8904f" stroke-width="2.6"/><path d="M25 8 l3 4 l-3 3 l-3 -3z" fill="#bfd9e6"/></svg>
+      <h3>Wedding Reception</h3>
+      <p class="when">Saturday, 13 February 2027 · 7 pm</p>
+      <p class="where">The Grand Pearl Ballroom<br>Banani, Dhaka</p>
+      <p class="links"><a data-ics="../cal/reception.ics" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ayaan%20%26%20Aisha%20%E2%80%94%20Wedding%20Reception&amp;dates=20270213T130000Z/20270213T170000Z&amp;location=The%20Grand%20Pearl%20Ballroom%2C%20Banani%2C%20Dhaka">Save the date</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Grand%20Pearl%20Ballroom%2C%20Banani%2C%20Dhaka">Directions ›</a></p>
+    </article>
+    <article class="ev">
+      <svg class="ic" viewBox="0 0 40 40"><path d="M24 7 A13 13 0 1 0 31 31 A10.5 10.5 0 1 1 24 7Z" fill="#b8904f"/><path d="M29 12 l1.4 3 l3.2 .3 l-2.4 2.1 l.8 3.1 l-3 -1.7 l-3 1.7 l.8 -3.1 l-2.4 -2.1 l3.2 -.3z" fill="#b8904f"/></svg>
+      <h3>Walima</h3>
+      <p class="when">Monday, 15 February 2027 · 8 pm</p>
+      <p class="where">Rosewood Lawn<br>Dhanmondi, Dhaka</p>
+      <p class="links"><a data-ics="../cal/walima.ics" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ayaan%20%26%20Aisha%20%E2%80%94%20Walima&amp;dates=20270215T140000Z/20270215T180000Z&amp;location=Rosewood%20Lawn%2C%20Dhanmondi%2C%20Dhaka">Save the date</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rosewood%20Lawn%2C%20Dhanmondi%2C%20Dhaka">Directions ›</a></p>
+    </article>
+    <button class="again" id="again">↺&nbsp; Watch again</button>
+  </div>
+
+
+  <button class="pill" id="music" hidden>Pause music</button>
+  <p class="pill ghost" id="keep">Keep scrolling ↓</p>
+</div>
+
+<div id="track"></div>
+
+<script src="vendor/music.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

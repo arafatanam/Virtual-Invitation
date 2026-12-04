@@ -250,7 +250,7 @@ function setFlip(f, v) {
   f.classList.remove('go'); void f.offsetWidth; f.classList.add('go');
   if (reduce) { f.querySelector('.bottom span').textContent = v; f.querySelector('.lf span').textContent = v; f.classList.remove('go'); }
 }
-const target = new Date('2027-05-15T16:00:00+02:00').getTime();
+const target = new Date('2027-02-13T19:00:00+06:00').getTime();
 function count() {
   let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
   const vals = { d: Math.floor(s / 86400) }; s %= 86400; vals.h = Math.floor(s / 3600); s %= 3600; vals.m = Math.floor(s / 60); vals.s = s % 60;

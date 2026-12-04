@@ -2,3 +2,7 @@
 .DS_Store
 Thumbs.db
 *_test.html
+_source/
+_work/
+*.psd
+__pycache__/

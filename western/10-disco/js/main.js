@@ -242,7 +242,7 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 document.querySelectorAll('.panel').forEach(p => io.observe(p));
 
 /* countdown */
-const target = new Date('2027-12-31T20:00:00+00:00').getTime(), pad = (n, l = 2) => String(n).padStart(l, '0');
+const target = new Date('2027-02-13T19:00:00+06:00').getTime(), pad = (n, l = 2) => String(n).padStart(l, '0');
 function count() { let s = Math.max(0, Math.floor((target - Date.now()) / 1000)); const dd = Math.floor(s / 86400); s %= 86400; const h = Math.floor(s / 3600); s %= 3600; const m = Math.floor(s / 60); s %= 60;
   $('#cd-d').textContent = pad(dd, 3); $('#cd-h').textContent = pad(h); $('#cd-m').textContent = pad(m); $('#cd-s').textContent = pad(s); }
 count(); setInterval(count, 1000);

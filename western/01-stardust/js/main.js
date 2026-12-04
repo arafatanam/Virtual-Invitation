@@ -232,7 +232,7 @@ function buildShapes() {
   // 1: names
   const script = s => `${s}px "Pinyon Script", "Snell Roundhand", cursive`;
   const caps = s => `500 ${s}px "Cinzel", Georgia, serif`;
-  const nameLines = box.portrait ? ['Elena', '&', 'Marcus'] : ['Elena & Marcus'];
+  const nameLines = box.portrait ? ['Ayaan', '&', 'Aisha'] : ['Ayaan & Aisha'];
   fit2D(textPts(nameLines, script, aspect), box, flat, attrs[1].array);
 
   // 2: interlocked rings (true 3D)
@@ -248,7 +248,7 @@ function buildShapes() {
   }
 
   // 3: the date
-  const dateLines = box.portrait ? ['12 · 06', '2027'] : ['12 · 06 · 2027'];
+  const dateLines = box.portrait ? ['13 · 02', '2027'] : ['13 · 02 · 2027'];
   fit2D(textPts(dateLines, caps, aspect), box, flat, attrs[3].array);
 
   // 4: a puffy 3D heart
@@ -433,7 +433,7 @@ addEventListener('scroll', () => {
 }, { passive: true });
 
 /* ================= countdown ================= */
-const target = new Date('2027-06-12T17:00:00+02:00').getTime();
+const target = new Date('2027-02-13T19:00:00+06:00').getTime();
 const pad = (n, l = 2) => String(n).padStart(l, '0');
 function count() {
   let s = Math.max(0, Math.floor((target - Date.now()) / 1000));

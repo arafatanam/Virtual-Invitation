@@ -72,7 +72,7 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 document.querySelectorAll('.suite:not(.hero)').forEach(s => io.observe(s));
 
 /* ================= countdown ================= */
-const target = new Date('2028-03-04T19:00:00+06:00').getTime();
+const target = new Date('2027-02-13T19:00:00+06:00').getTime();
 const cd = ['d', 'h', 'm', 's'].map(k => $('#cd-' + k));
 function count() { const s = Math.max(0, Math.floor((target - Date.now()) / 1000));
   [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60].forEach((n, i) => cd[i].textContent = String(n).padStart(2, '0')); }
